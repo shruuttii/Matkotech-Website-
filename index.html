@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matkotech Distributors Pvt Ltd — Precision Manufacturing Solutions</title>
+  <meta name="description" content="Matkotech Distributors Pvt Ltd delivers world-class manufacturing, fabrication, and engineering solutions. Trusted by industry leaders worldwide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css?v=1.6">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css"/>
+</head>
+<body class="home-page">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Matkotech Distributors Pvt Ltd">
+      </a>
+<ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link active" id="nav-home" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" class="nav-link" id="nav-about" data-i18n="nav.about">About Us</a></li>
+        <li><a href="services.html" class="nav-link" id="nav-services" data-i18n="nav.services">Products & Services</a></li>
+        <li><a href="contact.html" class="nav-link" id="nav-contact" data-i18n="nav.contact">Contact Us</a></li>
+      </ul>
+
+
+      <div class="nav-actions">
+        <!-- NAV SEARCH (Moved and always visible) -->
+        <div class="nav-search-wrap" id="nav-search-wrap">
+          <div class="nav-search-box">
+            <svg class="search-icon-static" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="nav-search-input" placeholder="Search..." autocomplete="off">
+          </div>
+          <div class="nav-search-results" id="nav-search-results"></div>
+        </div>
+
+        <div class="lang-dropdown" id="lang-dropdown">
+          <button class="lang-dropdown-btn" id="lang-dropdown-btn" aria-label="Select Language">
+            <span class="fi fi-us" id="current-lang-flag"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang-dropdown-menu" id="lang-dropdown-menu">
+            <li data-lang="en"><span class="fi fi-us"></span> English</li>
+            <li data-lang="hi"><span class="fi fi-in"></span> Hindi</li>
+            <li data-lang="gu"><span class="fi fi-in"></span> Gujarati</li>
+            <li data-lang="es"><span class="fi fi-es"></span> Spanish</li>
+            <li data-lang="fr"><span class="fi fi-fr"></span> French</li>
+            <li data-lang="de"><span class="fi fi-de"></span> German</li>
+            <li data-lang="zh"><span class="fi fi-cn"></span> Mandarin</li>
+          </ul>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+    <section class="hero hero-v3">
+    <!-- Robot PCB Background Image -->
+    <div class="hero-bg-image"></div>
+    <!-- Particles Overlay -->
+    <canvas id="hero-particles"></canvas>
+    <!-- Gradient overlay layers -->
+    <div class="hero-v3-overlay"></div>
+
+    <div class="hero-v3-container">
+      <!-- Left: Text Content -->
+      <div class="hero-v3-content">
+        <h1 class="hero-v3-title">
+          <span data-i18n="hero.title.line1">Powering</span><br>
+          <span class="hero-accent-green" data-i18n="hero.title.line2">Engineering</span><br>
+          <span data-i18n="hero.title.line3">Excellence</span>
+        </h1>
+        <p class="hero-v3-subtitle" data-i18n="hero.subtitle.v2">
+          Matkotech Distributors Private Limited is a full-service engineering hub based in Ahmedabad, transforming complex ideas into market-ready products. We provide a unified ecosystem that bridges the gap between initial concept and mass production
+        </p>
+      </div>
+      <!-- Right: Spacer -->
+      <div class="hero-v3-spacer"></div>
+    </div>
+  </section>
+
+  <!-- ===== CORE ENGINEERING CAPABILITIES ===== -->
+  <section class="capabilities-v3" id="services">
+    <div class="cap-container">
+      <div class="cap-header">
+        <h2 class="cap-title" data-i18n="cap.title">Core Engineering <span class="accent-green">Capabilities</span></h2>
+        <p class="cap-subtitle" data-i18n="cap.subtitle">Comprehensive technical expertise powering the next generation of industrial innovation</p>
+      </div>
+
+      <div class="cap-grid">
+        <!-- Card 1: Electrical Design -->
+        <a href="electrical-design.html" class="cap-card" style="--bg-image: url('https://cadd.net.in/cadd/uploads/2025/10/18.png')">
+
+          <h3 class="cap-card-title" data-i18n="cap.elec">Electrical Design</h3>
+        </a>
+
+        <!-- Card 2: Mechanical Design -->
+        <a href="mechanical-design.html" class="cap-card" style="--bg-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtdsMOPD1Lxxx14XHhPkuN8RJjKD8FJ542Pg&amp;s')">
+
+          <h3 class="cap-card-title" data-i18n="cap.mech">Mechanical Design</h3>
+        </a>
+
+        <!-- Card 3: Firmware Design -->
+        <a href="firmware-design.html" class="cap-card" style="--bg-image: url('hero_bg_macro.png')">
+
+          <h3 class="cap-card-title" data-i18n="cap.firm">Firmware Design</h3>
+        </a>
+
+        <!-- Card 4: Supply Chain Management -->
+        <a href="supply-chain.html" class="cap-card" style="--bg-image: url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&amp;fit=crop&amp;q=80&amp;w=1600')">
+
+          <h3 class="cap-card-title" data-i18n="cap.supply">Supply Chain Management</h3>
+        </a>
+
+        <!-- Card 5: Program Management -->
+        <a href="program-management.html" class="cap-card" style="--bg-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&amp;fit=crop&amp;q=80&amp;w=1600')">
+
+          <h3 class="cap-card-title" data-i18n="cap.prog">Program Management</h3>
+        </a>
+
+        <!-- Card 6: Software Development -->
+        <a href="software-development.html" class="cap-card" style="--bg-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;q=80&amp;w=1600')">
+
+          <h3 class="cap-card-title" data-i18n="cap.soft">Software Development</h3>
+        </a>
+
+        <!-- Card 7: Industrial Design -->
+        <a href="industrial-design.html" class="cap-card" style="--bg-image: url('https://images.unsplash.com/photo-1581291518633-83b4ebd1d83e?auto=format&amp;fit=crop&amp;q=80&amp;w=1600')">
+
+          <h3 class="cap-card-title" data-i18n="cap.indus">Industrial Design</h3>
+        </a>
+
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== INDUSTRIES WE SERVE ===== -->
+  <section class="industries-v1" id="industries">
+    <div class="industries-container">
+      <div class="cap-header">
+        <h2 class="cap-title" data-i18n="industries.title">Industries We <span class="accent-green">Serve</span></h2>
+        <p class="cap-subtitle" data-i18n="industries.subtitle">Tailored engineering solutions for diverse industrial sectors worldwide</p>
+      </div>
+
+      <div class="industries-carousel">
+        <div class="industries-track">
+          <!-- Slide 1 -->
+          <div class="industry-card">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800" alt="Automotive">
+            <div class="industry-overlay">
+              <h3 class="industry-name" data-i18n="ind.auto">AUTOMOTIVE</h3>
+            </div>
+          </div>
+          <!-- Slide 2 -->
+          <div class="industry-card">
+            <img src="telecom_equipment_montage_1777804204286.png" alt="Telecom">
+            <div class="industry-overlay">
+              <h3 class="industry-name" data-i18n="ind.telecom">TELECOM</h3>
+            </div>
+          </div>
+          <!-- Slide 3 -->
+          <div class="industry-card">
+            <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&q=80&w=800" alt="Consumer Electronics">
+            <div class="industry-overlay">
+              <h3 class="industry-name" data-i18n="ind.consumer">CONSUMER ELECTRONICS</h3>
+            </div>
+          </div>
+          <!-- Slide 4 -->
+          <div class="industry-card">
+            <img src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?auto=format&fit=crop&q=80&w=800" alt="Industrial Power Electronics">
+            <div class="industry-overlay">
+              <h3 class="industry-name" data-i18n="ind.power">INDUSTRIAL POWER ELECTRONICS</h3>
+            </div>
+          </div>
+          <!-- Slide 5 -->
+          <div class="industry-card">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&q=80&w=800" alt="Space & Defence">
+            <div class="industry-overlay">
+              <h3 class="industry-name" data-i18n="ind.space">SPACE & DEFENCE</h3>
+            </div>
+          </div>
+          <!-- Slide 6 -->
+          <div class="industry-card">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=800" alt="Medtech">
+            <div class="industry-overlay">
+              <h3 class="industry-name" data-i18n="ind.medtech">MEDTECH</h3>
+            </div>
+          </div>
+          
+          <!-- Duplicate for seamless loop -->
+          <div class="industry-card" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=800" alt="">
+            <div class="industry-overlay"><h3 class="industry-name">AUTOMOTIVE</h3></div>
+          </div>
+          <div class="industry-card" aria-hidden="true">
+            <img src="telecom_equipment_montage_1777804204286.png" alt="">
+            <div class="industry-overlay"><h3 class="industry-name">TELECOM</h3></div>
+          </div>
+          <div class="industry-card" aria-hidden="true">
+            <img src="https://images.unsplash.com/photo-1550009158-9ebf69173e03?auto=format&fit=crop&q=80&w=800" alt="">
+            <div class="industry-overlay"><h3 class="industry-name">CONSUMER ELECTRONICS</h3></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="logo.png" alt="Matkotech Distributors Pvt Ltd">
+          </a>
+<div class="footer-address">
+            <svg class="footer-address-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px; margin-bottom: 12px; color: #E05D5D; display: block;">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <a href="https://www.google.com/maps/search/?api=1&query=Matkotech+Distributors+Pvt+Ltd+Ahmedabad" target="_blank" class="footer-address-link">
+              Matkotech Distributors Pvt Ltd<br/>
+              1307-13th Floor, AWS-2, Opp Vasundhara Society, Gulbai Tekra, Ambavadi, Ahmedabad - 380006<br/>Gujarat, India
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Products & Services</a></li>
+            <li><a href="about.html">Careers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Get In Touch</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <span class="footer-contact-label">Phone</span>
+                <a href="tel:+919712463367" class="footer-contact-value">+91 9712463367</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <div>
+                <span class="footer-contact-label">Email</span>
+                <a href="mailto:sales@matkotech.com" class="footer-contact-value">sales@matkotech.com</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <span class="footer-contact-label">Business Hours:</span>
+                <div class="footer-hours-grid">
+                  Mon - Fri: 9:00 AM - 6:00 PM<br/>
+                  Sat & Sun: Closed
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <div class="footer-copyright">
+          &copy; 2026 Designed By <span>Matkotech Distributors Pvt Ltd</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="translations.js?v=1.3"></script>
+  <script src="index.js?v=1.3"></script>
+
+</body>
+</html>

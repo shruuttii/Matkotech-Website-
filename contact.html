@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Matkotech Distributors Pvt Ltd</title>
+  <meta name="description"
+    content="Get in touch with Matkotech Distributors Pvt Ltd for a free quote, technical consultation, or project inquiry. We respond within 24 hours." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="index.css?v=1.6">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/lipis/flag-icons@7.0.0/css/flag-icons.min.css" />
+</head>
+
+<body class="contact-page">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Matkotech Distributors Pvt Ltd">
+      </a>
+<ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link" id="nav-home" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" class="nav-link" id="nav-about" data-i18n="nav.about">About Us</a></li>
+        <li><a href="services.html" class="nav-link" id="nav-services" data-i18n="nav.services">Products & Services</a>
+        </li>
+        <li><a href="contact.html" class="nav-link active" id="nav-contact" data-i18n="nav.contact">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- NAV SEARCH (Moved and always visible) -->
+        <div class="nav-search-wrap" id="nav-search-wrap">
+          <div class="nav-search-box">
+            <svg class="search-icon-static" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="nav-search-input" placeholder="Search..." autocomplete="off">
+          </div>
+          <div class="nav-search-results" id="nav-search-results"></div>
+        </div>
+        <div class="lang-dropdown" id="lang-dropdown">
+          <button class="lang-dropdown-btn" id="lang-dropdown-btn" aria-label="Select Language">
+            <span class="fi fi-us" id="current-lang-flag"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="m6 9 6 6 6-6" />
+            </svg>
+          </button>
+          <ul class="lang-dropdown-menu" id="lang-dropdown-menu">
+            <li data-lang="en"><span class="fi fi-us"></span> English</li>
+            <li data-lang="hi"><span class="fi fi-in"></span> Hindi</li>
+            <li data-lang="gu"><span class="fi fi-in"></span> Gujarati</li>
+            <li data-lang="es"><span class="fi fi-es"></span> Spanish</li>
+            <li data-lang="fr"><span class="fi fi-fr"></span> French</li>
+            <li data-lang="de"><span class="fi fi-de"></span> German</li>
+            <li data-lang="zh"><span class="fi fi-cn"></span> Mandarin</li>
+          </ul>
+        </div>
+
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5" />
+            <line x1="12" y1="1" x2="12" y2="3" />
+            <line x1="12" y1="21" x2="12" y2="23" />
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+            <line x1="1" y1="12" x2="3" y2="12" />
+            <line x1="21" y1="12" x2="23" y2="12" />
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+          </svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- CONTACT SPLIT LAYOUT -->
+  <main class="contact-split-layout">
+
+    <!-- LEFT PANEL (40%) -->
+    <div class="contact-left-panel">
+      <div class="left-panel-content">
+        <h1 class="contact-title" data-i18n="contact.title">Contact Us</h1>
+
+        <div class="contact-details">
+          <div class="detail-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <a href="tel:+919712463367">+91 9712463367</a>
+          </div>
+          <div class="detail-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="16" x="2" y="4" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <a href="mailto:sales@matkotech.com">sales@matkotech.com</a>
+          </div>
+          <div class="detail-item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <a href="https://www.google.com/maps/search/?api=1&query=Matkotech+Distributors+Pvt+Ltd+Ahmedabad"
+              target="_blank">
+              Matkotech Distributors Pvt Ltd<br />
+              1307-13th Floor, AWS-2, Opp Vasundhara Society, Gulbai Tekra, Ambavadi, Ahmedabad - 380006<br/>Gujarat, India
+            </a>
+          </div>
+        </div>
+
+        <div class="map-container">
+          <iframe src="https://maps.google.com/maps?q=Matkotech+Distributors+Pvt+Ltd,+Ahmedabad&output=embed"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT PANEL (60%) -->
+    <div class="contact-right-panel">
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-name" data-i18n="contact.form.name">Full Name</label>
+              <input type="text" id="contact-name" name="name" required autofocus />
+            </div>
+            <div class="form-group">
+              <label for="contact-company" data-i18n="contact.form.company">Company Name</label>
+              <input type="text" id="contact-company" name="company" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contact-phone" data-i18n="contact.form.phone">Phone Number</label>
+              <input type="tel" id="contact-phone" name="phone" />
+            </div>
+            <div class="form-group">
+              <label for="contact-email" data-i18n="contact.form.email">Email Address</label>
+              <input type="email" id="contact-email" name="email" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label data-i18n="contact.form.service">Product / Services (optional)</label>
+            <div class="ms-wrapper" id="ms-wrapper">
+              <div class="ms-trigger" id="ms-trigger">
+                <span id="ms-selected-text">Select Options</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="m6 9 6 6 6-6" />
+                </svg>
+              </div>
+              <div class="ms-options" id="ms-options">
+                <label class="ms-option all-option">
+                  <input type="checkbox" id="ms-all" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Select All</span>
+                </label>
+                <div class="ms-divider"></div>
+                <label class="ms-option">
+                  <input type="checkbox" name="service" value="electrical" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Electrical Design</span>
+                </label>
+                <label class="ms-option">
+                  <input type="checkbox" name="service" value="mechanical" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Mechanical Design</span>
+                </label>
+                <label class="ms-option">
+                  <input type="checkbox" name="service" value="firmware" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Firmware Design</span>
+                </label>
+                <label class="ms-option">
+                  <input type="checkbox" name="service" value="app" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Software Development</span>
+                </label>
+                <label class="ms-option">
+                  <input type="checkbox" name="service" value="supply-chain" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Supply Chain Management</span>
+                </label>
+                <label class="ms-option">
+                  <input type="checkbox" name="service" value="program" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Program Management</span>
+                </label>
+                <label class="ms-option">
+                  <input type="checkbox" name="service" value="industrial" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Industrial Design</span>
+                </label>
+                <label class="ms-option others-option">
+                  <input type="checkbox" name="service" value="others" id="ms-others" />
+                  <span class="ms-checkbox"></span>
+                  <span class="ms-text">Others</span>
+                  <span class="ms-mail-icon" title="Ask for customization">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                      <polyline points="22,6 12,13 2,6"></polyline>
+                    </svg>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+            
+          <div class="form-group others-msg-container" id="others-msg-container" style="display: none; margin-top: 20px;">
+              <label for="contact-others-message">Please specify (Customization)</label>
+              <textarea id="contact-others-message" name="others_details" rows="2" placeholder="Tell us more about your customization needs..."></textarea>
+            </div>
+
+          <div class="form-group">
+            <label for="contact-message" data-i18n="contact.form.message">Message</label>
+            <textarea id="contact-message" name="message" rows="4" data-i18n="contact.form.message"
+              placeholder="Message" required></textarea>
+          </div>
+
+          <div class="form-group">
+            <label for="contact-file" data-i18n="contact.form.file">Attach File (optional)</label>
+            <input type="file" id="contact-file" name="file" class="file-input" />
+          </div>
+
+
+          <div class="form-group captcha-group">
+            <label for="contact-captcha" data-i18n="contact.form.captcha">CAPTCHA</label>
+            <div class="captcha-wrapper">
+              <div class="captcha-box">
+                <canvas id="captcha-canvas" width="130" height="44"></canvas>
+                <button type="button" id="refresh-captcha" class="captcha-refresh" title="Get new code">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 4v6h-6"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
+                </button>
+              </div>
+              <input type="text" id="contact-captcha" name="captcha" placeholder="Enter the code" required autocomplete="off" />
+            </div>
+          </div>
+
+          <button type="submit" class="btn-submit-orange" id="contact-submit-btn" data-i18n="contact.form.submit">
+            SEND MESSAGE
+          </button>
+        </form>
+
+        <div class="form-success" id="form-success">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#F97316" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <path d="m9 12 2 2 4-4" />
+          </svg>
+          <h3 data-i18n="contact.success.title">Message Sent!</h3>
+          <p data-i18n="contact.success.text">Thank you for reaching out. We will get back to you shortly.</p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-main">
+        <!-- Column 1: Brand & Address -->
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="logo.png" alt="Matkotech Distributors Pvt Ltd">
+          </a>
+<div class="footer-address">
+            <svg class="footer-address-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round"
+              style="width: 20px; height: 20px; margin-bottom: 12px; color: #E05D5D; display: block;">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <a href="https://www.google.com/maps/search/?api=1&query=Matkotech+Distributors+Pvt+Ltd+Ahmedabad"
+              target="_blank" class="footer-address-link">
+              Matkotech Distributors Pvt Ltd<br />
+              1307-13th Floor, AWS-2, Opp Vasundhara Society, Gulbai Tekra, Ambavadi, Ahmedabad - 380006<br/>Gujarat, India
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Explore -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Products & Services</a></li>
+            <li><a href="about.html">Careers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Get In Touch -->
+        <div class="footer-col">
+          <h4 class="footer-col-title">Get In Touch</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+              <div>
+                <span class="footer-contact-label">Phone</span>
+                <a href="tel:+919712463367" class="footer-contact-value">+91 9712463367</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="16" x="2" y="4" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <div>
+                <span class="footer-contact-label">Email</span>
+                <a href="mailto:sales@matkotech.com" class="footer-contact-value">sales@matkotech.com</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <div>
+                <span class="footer-contact-label">Business Hours:</span>
+                <div class="footer-hours-grid">
+                  Mon - Fri: 9:00 AM - 6:00 PM<br />
+                  Sat & Sun: Closed
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <div class="footer-copyright">
+          &copy; 2026 Designed By <span>Matkotech Distributors Pvt Ltd</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="translations.js?v=1.2"></script>
+  <script src="index.js?v=1.2"></script>
+</body>
+
+</html>

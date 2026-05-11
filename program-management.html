@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Management — Matkotech Distributors Pvt Ltd</title>
+  <meta name="description" content="Expert program and project management for engineering and manufacturing. Timeline tracking, budgeting, and client relations." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css?v=1.6">
+</head>
+<body class="page-program">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Matkotech Distributors Pvt Ltd">
+      </a>
+<ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link" id="nav-home" data-i18n="nav.home">Home</a></li>
+        <li><a href="about.html" class="nav-link" id="nav-about" data-i18n="nav.about">About Us</a></li>
+        <li><a href="services.html" class="nav-link active" id="nav-services" data-i18n="nav.services">Products & Services</a></li>
+        <li><a href="contact.html" class="nav-link" id="nav-contact" data-i18n="nav.contact">Contact Us</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <!-- NAV SEARCH (Moved and always visible) -->
+        <div class="nav-search-wrap" id="nav-search-wrap">
+          <div class="nav-search-box">
+            <svg class="search-icon-static" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="text" id="nav-search-input" placeholder="Search..." autocomplete="off">
+          </div>
+          <div class="nav-search-results" id="nav-search-results"></div>
+        </div>
+        <div class="lang-dropdown" id="lang-dropdown">
+          <button class="lang-dropdown-btn" id="lang-dropdown-btn" aria-label="Select Language">
+            <span class="fi fi-us" id="current-lang-flag"></span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <ul class="lang-dropdown-menu" id="lang-dropdown-menu">
+            <li data-lang="en"><span class="fi fi-us"></span> English</li>
+            <li data-lang="hi"><span class="fi fi-in"></span> Hindi</li>
+            <li data-lang="gu"><span class="fi fi-in"></span> Gujarati</li>
+            <li data-lang="es"><span class="fi fi-es"></span> Spanish</li>
+            <li data-lang="fr"><span class="fi fi-fr"></span> French</li>
+            <li data-lang="de"><span class="fi fi-de"></span> German</li>
+            <li data-lang="zh"><span class="fi fi-cn"></span> Mandarin</li>
+          </ul>
+        </div>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+      <button class="nav-toggle" id="nav-toggle"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+
+  <!-- SERVICE HERO -->
+  <section class="fw-hero-fullscreen page-hero" id="service-hero">
+
+    <div class="hero-v2-overlay"></div>
+    <div class="section-container hero-content-anim">
+
+      <h1 class="fw-hero-title">Program Management</h1>
+      <p class="fw-hero-subtitle">Expert management of complex engineering and manufacturing cycles.</p>
+      <div class="fw-hero-actions">
+        <a href="services.html" class="btn-glass-dark">&larr; Back to Services</a>
+      </div>
+    </div>
+  </section>
+  <!-- SERVICES REDESIGN (CAROUSEL + ANIMATED BG) -->
+  <section class="fw-services-section scroll-animate" id="fw-services">
+    <!-- Animated Tech Background -->
+    <canvas id="tech-bg"></canvas>
+    
+    <div class="section-container" style="position: relative; z-index: 2;">
+      <div class="v3-header">
+        <h2 class="v3-title">Program Management</h2>
+        <p class="v3-subtitle">Orchestrating complex engineering projects from initial concept through mass production</p>
+      </div>
+
+      <div class="fw-carousel-wrapper">
+        <button class="fw-carousel-btn fw-carousel-prev" aria-label="Previous service">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+        
+        <div class="fw-services-carousel" id="fw-services-carousel">
+        
+
+        <!-- New Card: Financial Forecasting -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=600');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Financial Forecasting</h3>
+            <p class="fw-card-short">Accurate budget predictions and financial modeling to keep projects profitable</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Budget Tracking</li>
+                <li>ROI Analysis</li>
+                <li>Cost Estimation</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- New Card: Client Relations -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&q=80&w=600');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Client Relations</h3>
+            <p class="fw-card-short">Transparent communication and steadfast management of stakeholder expectations</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Progress Reporting</li>
+                <li>Requirement Gathering</li>
+                <li>Stakeholder Alignment</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- New Card: Timeline Management -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('timeline_management_bg.png');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Timeline Management</h3>
+            <p class="fw-card-short">Rigorous scheduling and critical path management for on-time delivery</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Gantt Charts</li>
+                <li>Critical Path Method</li>
+                <li>Milestone Tracking</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+
+        <!-- New Card: Pitch Decks -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&q=80&w=600');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Pitch Decks</h3>
+            <p class="fw-card-short">Compelling presentations and technical documentation for investor readiness</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Executive Summaries</li>
+                <li>Technical Overviews</li>
+                <li>Market Positioning</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 1 -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=600');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Cross-Functional Coordination</h3>
+            <p class="fw-card-short">Seamlessly aligning hardware, software, and mechanical teams to ensure unified progress</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Team Synchronization</li>
+                <li>Milestone Tracking</li>
+                <li>Resource Allocation</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&q=80&w=600');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Risk Mitigation</h3>
+            <p class="fw-card-short">Proactively identifying and neutralizing technical and supply chain bottlenecks</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Failure Mode Analysis</li>
+                <li>Contingency Planning</li>
+                <li>Schedule Buffering</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('agile_waterfall_bg.png');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Agile & Waterfall Methods</h3>
+            <p class="fw-card-short">Tailoring project management frameworks to fit your specific product development needs</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Sprint Planning</li>
+                <li>Gantt Charting</li>
+                <li>Iterative Development</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('budgeting_cost_control_bg.png');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Budgeting & Cost Control</h3>
+            <p class="fw-card-short">Strict financial oversight to deliver enterprise-grade hardware within expected margins</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>BOM Cost Reduction</li>
+                <li>Expense Forecasting</li>
+                <li>NRE Management</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=600');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">Stakeholder Reporting</h3>
+            <p class="fw-card-short">Transparent, high-level dashboards and regular updates for executive alignment</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>Executive Summaries</li>
+                <li>KPI Dashboards</li>
+                <li>Phase-Gate Reviews</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="fw-service-card">
+          <div class="fw-card-img" style="background-image: url('https://trio-engineering.com/wp-content/uploads/Untitled-3.png');"></div>
+          <div class="fw-card-content">
+            <h3 class="fw-card-title">New Product Intro (NPI)</h3>
+            <p class="fw-card-short">Expert guidance through the critical transition from functional prototype to mass manufacturing</p>
+            <div class="fw-card-details">
+              <ul>
+                <li>EVT / DVT / PVT Phases</li>
+                <li>Factory Bring-Up</li>
+                <li>Pilot Run Oversight</li>
+              </ul>
+              <a href="contact.html" class="fw-card-btn">Discuss Project &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        </div> <!-- End carousel container -->
+        
+        <button class="fw-carousel-btn fw-carousel-next" aria-label="Next service">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+        </button>
+      </div> <!-- End carousel wrapper -->
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <img src="logo.png" alt="Matkotech Distributors Pvt Ltd">
+          </a>
+          <div class="footer-address">
+            <svg class="footer-address-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px; margin-bottom: 12px; color: #E05D5D; display: block;">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <a href="https://www.google.com/maps/search/?api=1&query=Matkotech+Distributors+Pvt+Ltd+Ahmedabad" target="_blank" class="footer-address-link">
+              Matkotech Distributors Pvt Ltd<br/>
+              1307-13th Floor, AWS-2, Opp Vasundhara Society, Gulbai Tekra, Ambavadi, Ahmedabad - 380006<br/>Gujarat, India
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Explore</h4>
+          <ul class="footer-nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Products & Services</a></li>
+            <li><a href="about.html">Careers</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Get In Touch</h4>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <span class="footer-contact-label">Phone</span>
+                <a href="tel:+919712463367" class="footer-contact-value">+91 9712463367</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <div>
+                <span class="footer-contact-label">Email</span>
+                <a href="mailto:sales@matkotech.com" class="footer-contact-value">sales@matkotech.com</a>
+              </div>
+            </div>
+            <div class="footer-contact-item">
+              <svg class="footer-contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <span class="footer-contact-label">Business Hours:</span>
+                <div class="footer-hours-grid">
+                  Mon - Fri: 9:00 AM - 6:00 PM<br/>
+                  Sat & Sun: Closed
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <a href="#" class="footer-bottom-link">Privacy Policy</a>
+        <div class="footer-copyright">
+          &copy; 2026 Designed By <span>Matkotech Distributors Pvt Ltd</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="index.js?v=2.0"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: "0px 0px -50px 0px" });
+      
+      document.querySelectorAll('.scroll-animate').forEach(el => observer.observe(el));
+    });
+  </script>
+</body>
+</html>
